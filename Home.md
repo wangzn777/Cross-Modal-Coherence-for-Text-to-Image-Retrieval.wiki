@@ -1,14 +1,14 @@
-## one stage model:
+## one-stage model:
 
 ### preprocess
 
 ```chart
 image -> |image_encoder| \
-                       | - discourse_classifier -> axilaury information(object, actions, scene, environment, etc.) -> BCEWithLogitsLoss + TripletLoss => loss
+                       | - ...? -> axiliary information(object, actions, scene, environment, etc.) -> congruence target label 
 text ->  |text_encoder | /
 ```
 
-### congrent
+### congruence
 
 ```chart
 image -> |image_encoder| \
@@ -16,7 +16,7 @@ image -> |image_encoder| \
 text ->  |text_encoder | /
 ```
 
-### conhrent
+### coherence
 
 ```chart
 image -> |image_encoder| \
@@ -26,7 +26,7 @@ text ->  |text_encoder | /
 
 calculate correlation special metrices
 
-## two stage model:
+## two-stage model:
 
 ```
 image -> |image_encoder| \
