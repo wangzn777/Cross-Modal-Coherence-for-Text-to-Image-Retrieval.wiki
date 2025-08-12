@@ -1,5 +1,13 @@
 ## one stage model:
 
+### preprocess
+
+```chart
+image -> |image_encoder| \
+                       | - discourse_classifier -> axilaury information(object, actions, scene, environment, etc.) -> BCEWithLogitsLoss + TripletLoss => loss
+text ->  |text_encoder | /
+```
+
 ### congrent
 
 ```chart
