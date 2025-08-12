@@ -33,7 +33,7 @@ image -> |image_encoder| \
                        | - discourse_classifier -> cogrent: {yes, no}
 text ->  |text_encoder | /             |
 image -> |image_encoder| \            \|/
-                       | -----------(concat)------------> discourse_classifier -> cohrent: {r1, r2, r3, ...}
+                       | -----------(concat)------------> CNN -> discourse_classifier -> cohrent: {r1, r2, r3, ...}
 text ->  |text_encoder | /
 ```
 
