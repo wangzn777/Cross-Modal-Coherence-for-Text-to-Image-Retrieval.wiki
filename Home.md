@@ -42,4 +42,5 @@ text ->  |text_encoder | /
 1. discourse_classifier: fc
 1. sentence_encoder: embed_layer + lstm(替换替换为) [+ attention_layer]
 1. attention_layer: hiden
+1. CNN: representation model(feature extraction),找图片重要区域
 
