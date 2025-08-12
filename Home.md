@@ -4,7 +4,7 @@
 
 ```chart
 image -> |image_encoder| \
-                       | - ...? -> axiliary information(object, actions, scene, environment, etc.) -> congruence target label 
+                       | - ...models? -> axiliary information(object, actions, scene, environment, etc.) -> congruence target label 
 text ->  |text_encoder | /
 ```
 
