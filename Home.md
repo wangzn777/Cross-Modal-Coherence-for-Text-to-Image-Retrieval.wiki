@@ -2,11 +2,19 @@
 
 ### preprocess
 
-```chart
-image -> |image_encoder| \
-                       | - ...models? -> axiliary information(object, actions, scene, environment, etc.) -> congruence target label 
-text ->  |text_encoder | /
+```mermaid
+graph TD
+  image[image] --> image_encoder(Image Encoder)
+  text[text] --> text_embed(Text Embed)
+  image_encoder --> model[model]
+  text_embed --> model
 ```
+
+> prossible model reference:
+>    1. xxxxx
+>    2. xxxx
+                       | - ...models? -> axiliary information(object, actions, scene, environment, etc.) -> congruence target label 
+
 
 ### congruence
 
